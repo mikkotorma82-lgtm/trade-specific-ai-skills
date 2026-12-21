@@ -2,7 +2,9 @@
 
 By Törmän Liikenne Oy.
 
-Two paid skills are available through Agensi. This repository is an introduction with fictional input examples; it does not contain the paid skills.
+Our Agensi profile lists 23 skills as checked on 21 December 2026: four are Free and 19 are USD 12 each. This repository introduces two of them with fictional input examples; it does not contain the skill files.
+
+Browse all 23 skills: https://www.agensi.io/creators/tormanliikenne
 
 ## Construction Tender Review
 
@@ -26,6 +28,13 @@ View the skill: https://www.agensi.io/skills/shopify-listing-audit-ranked-fixes-
 
 ## Access and price
 
-Each skill is listed at USD 12 on Agensi as checked on 8 November 2026. Check the product page and checkout for the current price and terms. Use the skills through a compatible agent connected to Agensi via MCP. Paid skill files are not downloadable from Agensi.
+The Agensi profile listed these four skills as Free on 21 December 2026:
+
+- Compose persistence and lifecycle map
+- SQL row multiplicity review
+- Incident timeline reconciliation
+- Shopify Listing Audit: ranked fixes and rewrites
+
+The other 19 skills were listed at USD 12 each, including Construction Tender Review. Check the product page and checkout for the current price and terms. Use the skills through a compatible agent connected to Agensi via MCP. Paid skill files are not downloadable from Agensi.
 
 The skill text and worked examples were created with AI assistance and checked by the maker. The input examples in this repository are fictional.
